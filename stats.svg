@@ -1,0 +1,9 @@
+<svg width="480" height="180" viewBox="0 0 480 180" xmlns="http://www.w3.org/2000/svg">
+  <rect width="480" height="180" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="38" fill="#58a6ff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18" font-weight="700">obgwew's GitHub Statistics</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15" fill="#c9d1d9">
+    <text x="24" y="82"><tspan fill="#58a6ff" font-weight="700">6</tspan> Public Repositories</text>
+    <text x="24" y="112"><tspan fill="#58a6ff" font-weight="700">2</tspan> Followers</text>
+    <text x="24" y="142"><tspan fill="#58a6ff" font-weight="700">19</tspan> Stars Earned</text>
+  </g>
+</svg>
